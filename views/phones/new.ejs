@@ -1,0 +1,19 @@
+<% layout("layouts/boilerplate") %>
+
+<h1>Add a New Phone</h1>
+
+<form action="/phones" method="POST" class="mb-4" novalidate>
+    <div class="mb-3">
+        <label for="phoneName" class="form-label">Phone Name</label>
+        <input type="text" class="form-control" id="phoneName" name="phoneName" required />
+    </div>
+    <div class="mb-3">
+        <label for="price" class="form-label">Price</label>
+        <input type="number" class="form-control" id="price" name="price" required />
+    </div>
+    <div class="mb-3 form-check">
+        <input type="checkbox" class="form-check-input" id="isIOS" name="isIOS" />
+        <label class="form-check-label" for="isIOS">Is iOS?</label>
+    </div>
+    <button type="submit" class="btn btn-success">Add Phone</button>
+</form>

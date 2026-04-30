@@ -1,0 +1,15 @@
+<% layout("layouts/boilerplate") %>
+
+<h1><%= phone.phoneName %></h1>
+
+<div class="card" style="width: 24rem;">
+    <div class="card-body">
+        <h5 class="card-title"><%= phone.phoneName %></h5>
+        <p class="card-text"><strong>Price:</strong> ₹<%= phone.price %></p>
+        <p class="card-text"><strong>iOS:</strong> <%= phone.isIOS ? "Yes" : "No" %></p>
+        <a href="/phones" class="btn btn-secondary">Back</a>
+        <form action="/phones/<%= phone._id %>/delete" method="POST" class="d-inline">
+            <button class="btn btn-danger">Delete</button>
+        </form>
+    </div>
+</div>

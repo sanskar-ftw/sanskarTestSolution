@@ -1,0 +1,30 @@
+<% layout("layouts/boilerplate") %>
+
+<h1>All Phones</h1>
+
+<% if (phones.length === 0) { %>
+    <p class="text-muted">No phones added yet.</p>
+<% } else { %>
+    <table class="table table-striped table-hover">
+        <thead class="table-dark">
+            <tr>
+                <th>Phone Name</th>
+                <th>Price</th>
+                <th>iOS</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody>
+            <% for (let phone of phones) { %>
+                <tr>
+                    <td><%= phone.phoneName %></td>
+                    <td>₹<%= phone.price %></td>
+                    <td><%= phone.isIOS ? "Yes" : "No" %></td>
+                    <td>
+                        <a href="/phones/<%= phone._id %>" class="btn btn-sm btn-info">View</a>
+                    </td>
+                </tr>
+            <% } %>
+        </tbody>
+    </table>
+<% } %>
